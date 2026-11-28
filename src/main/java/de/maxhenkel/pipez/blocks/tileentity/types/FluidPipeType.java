@@ -70,7 +70,7 @@ public class FluidPipeType extends PipeType<Fluid, FluidData> {
                 continue;
             }
             ResourceHandler<FluidResource> fluidHandler = extractingConnection.getFluidHandler();
-            if (fluidHandler == null) {
+            if (fluidHandler == null || ResourceHandlerUtil.isEmpty(fluidHandler)) {
                 continue;
             }
 
